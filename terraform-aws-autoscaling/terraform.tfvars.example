@@ -1,0 +1,12 @@
+aws_region           = "us-east-1"
+vpc_name             = "insset-ccm"
+app_name             = "restaurant"
+app_port             = 8080
+monitoring_port      = 19999
+ami_name_pattern     = "restaurant-landingpage-ubuntu26-*"
+ami_owner            = "self"
+instance_type        = "t3.micro"
+key_name             = "vockey"
+asg_min_size         = 1
+asg_max_size         = 2
+asg_desired_capacity = 1

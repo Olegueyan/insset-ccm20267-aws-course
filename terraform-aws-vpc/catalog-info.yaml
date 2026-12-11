@@ -1,0 +1,21 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: terraform-aws-vpc
+  title: Terraform AWS VPC
+  description: Terraform module to provision an AWS VPC (availability zones, subnets, gateways and routing) following AWS resource naming standards.
+  annotations:
+    github.com/project-slug: Lowess/terraform-aws-vpc
+  tags:
+    - terraform
+    - aws
+    - vpc
+    - networking
+  links:
+    - url: https://github.com/Lowess/terraform-aws-vpc
+      title: Repository
+      icon: github
+spec:
+  type: terraform-module
+  lifecycle: experimental
+  owner: devops

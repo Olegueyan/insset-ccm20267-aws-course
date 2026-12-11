@@ -1,0 +1,34 @@
+### Local Untracked Folder ###
+untrack/
+
+### Terraform ###
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+### Secrets & Keys ###
+.aws/
+*.pem
+*.key
+*.ppk
+.env
+.env.*
+
+### Tooling & Archives ###
+*.exe
+*.zip
+*.tar.gz
+
+### OS ###
+.DS_Store
+Thumbs.db

@@ -1,0 +1,33 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: restaurant-landingpage-alb
+  title: Restaurant Landing Page (AWS ALB)
+  description: |
+    Restaurant landing page deployed on AWS behind a public Application Load Balancer
+    with an Auto Scaling Group in private subnets, custom Ubuntu 26.04 AMI (Nginx & Netdata),
+    provisioned with Terraform.
+  annotations:
+    github.com/project-slug: Olegueyan/insset-ccm20267-aws-course
+    lighthouse.com/website-url: http://restaurant-alb-public-1221038581.us-east-1.elb.amazonaws.com
+  tags:
+    - aws
+    - terraform
+    - alb
+    - autoscaling
+    - nginx
+    - netdata
+  links:
+    - url: http://restaurant-alb-public-1221038581.us-east-1.elb.amazonaws.com
+      title: Website (ALB)
+      icon: web
+    - url: http://restaurant-alb-public-1221038581.us-east-1.elb.amazonaws.com:19999
+      title: Netdata Monitoring
+      icon: dashboard
+    - url: https://github.com/Olegueyan/insset-ccm20267-aws-course
+      title: GitHub Repository
+      icon: github
+spec:
+  type: website
+  lifecycle: production
+  owner: devops

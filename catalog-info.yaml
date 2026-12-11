@@ -1,8 +1,7 @@
 apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
-  name: rousselin:gaetan-alb
-  title: Rousselin Gaetan ALB
+  name: rousselin-alb
   description: |
     Restaurant landing page deployed on AWS behind a public Application Load Balancer
     with an Auto Scaling Group in private subnets, custom Ubuntu 26.04 AMI (Nginx & Netdata),
@@ -14,9 +13,8 @@ metadata:
     - aws
     - terraform
     - alb
-    - autoscaling
-    - nginx
     - netdata
+    - github
   links:
     - url: http://restaurant-alb-public-1221038581.us-east-1.elb.amazonaws.com
       title: Website (ALB)
@@ -30,4 +28,4 @@ metadata:
 spec:
   type: website
   lifecycle: production
-  owner: devops
+  owner: Gaëtan Rousselin

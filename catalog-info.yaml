@@ -1,8 +1,8 @@
 apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
-  name: restaurant-landingpage-alb
-  title: Restaurant Landing Page (AWS ALB)
+  name: rousselin:gaetan-alb
+  title: Rousselin Gaetan ALB
   description: |
     Restaurant landing page deployed on AWS behind a public Application Load Balancer
     with an Auto Scaling Group in private subnets, custom Ubuntu 26.04 AMI (Nginx & Netdata),
